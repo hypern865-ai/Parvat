@@ -1,0 +1,12 @@
+# Cursor / agent workspace (not part of the site)
+agent-tools/
+agent-transcripts/
+mcps/
+terminals/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cursor image cache copies (duplicate uploads with long paths)
+assets/c__Users_*
