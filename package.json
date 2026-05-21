@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Marketing site for **Parvat** high-protein, high-fibre multigrain atta by Chandrabijay Foods (Jaipur).",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hypern865-ai/Parvat.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hypern865-ai/Parvat/issues"
+  },
+  "homepage": "https://github.com/hypern865-ai/Parvat#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
